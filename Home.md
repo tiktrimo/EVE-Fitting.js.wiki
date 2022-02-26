@@ -31,7 +31,7 @@ Armor Hardeners| |
 Reactive Armor Hardeners| Only working as uniform armor hardener |
 
 ## Drones
-Drones are weird. The drone's turret accuracy is modified as below
+Drones are weird. The drone's turret accuracy is modified as below. This is only speculation. far from official gameplay
 Situation| Modifier Value|
 --- | --- |
 Target Velocity < Drone Orbit Velocity |1|
