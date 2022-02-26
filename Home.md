@@ -3,17 +3,39 @@ Welcome to the EVE-Fitting.js wiki!
 If you have any problems/suggestions please use [Github Issues Interface](https://github.com/tiktrimo/EVE-Fitting.js/issues)
 
 ## Currently supported type modules
-High Slot| note|
+High Slot| Note|
 --- | --- |
-Seconds | 301 | 
-Seconds | 301 | 
-Seconds | 301 | 
+Hybrid Turrets|  | 
+Projectile Turrets |  | 
+Energy turrets |  | 
+Missile Launcher | Missile hits the target immediately | 
 
-Mid Slot| note|
+Mid Slot| Note|
 --- | --- |
-Seconds | 301 | 
+Hull Repairers| | 
+Micro Warp Drive| | 
+Afterburners| | 
+Shield Boosters| | 
+Shield Hardeners| | 
+Target Painters| |
+Statis Webifier| |
+Statis Grappler| |
+Tracking Disruptors| |
+Guidance Disruptors| |
 
-Low Slot| note|
+
+Low Slot| Note|
 --- | --- |
-Seconds | 301 | 
+Armor Repairers|  | 
+Armor Hardeners| |
+Reactive Armor Hardeners| Only working as uniform armor hardener |
+
+## Drones
+Drones are weird. The drone's turret accuracy is modified as below
+Situation| Modifier Value|
+--- | --- |
+Target Velocity < Drone Orbit Velocity |1|
+Drone Orbit Velocity < Target Velocity < Drone MWD Velocity | Linear decrease |
+Drone MWD Velocity < Target Velocity |0.01|
+
 
