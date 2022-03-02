@@ -2,7 +2,8 @@ Welcome to the EVE-Fitting.js wiki!
 
 If you have any problems/suggestions please [read](https://github.com/tiktrimo/EVE-Fitting.js/wiki/Github-Issue-Interface) and use [Github Issues Interface](https://github.com/tiktrimo/EVE-Fitting.js/issues)
 
-## Currently supported type modules
+## supported modules
+Overload is not implemented yet. 
 High Slot| Note|
 --- | --- |
 Hybrid Turrets|  | 
