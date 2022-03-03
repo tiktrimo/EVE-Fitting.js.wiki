@@ -5,8 +5,8 @@
 ![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/attach.png)
 
  Step2:Fill out the form below
-- Browser: (e.g chrome, safari)
-- How to reproduce: (e.g Imported fit and started simulation. After some input something went wrong)
+- Browser name (version): (e.g chrome V98.0.4758.102, safari V15.2)
+- How to reproduce the bug : (e.g Imported fit and started simulation. After some input something went wrong)
 
 ## Suggestion
-Freely suggest any feature. I will try my best to implement new features
+Feel free to suggest features. I will try my best to implement them
