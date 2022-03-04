@@ -16,4 +16,4 @@ If the steps above fixed the bug or not, please report the bug!
 - How to reproduce the bug : (e.g Imported fit and started simulation. After some input something went wrong)
 
 # Suggestion
-Feel free to suggest features. I will try my best to implement them
+Feel free to suggest features. I will try my best to implement new feature
