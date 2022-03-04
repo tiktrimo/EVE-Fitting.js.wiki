@@ -1,6 +1,19 @@
 Welcome to the EVE-Fitting.js wiki!
 
-If you have any problems/suggestions please [read](https://github.com/tiktrimo/EVE-Fitting.js/wiki/Github-Issue-Interface) and use [Github Issues Interface](https://github.com/tiktrimo/EVE-Fitting.js/issues)
+If you have any problems/suggestions please [read](https://github.com/tiktrimo/EVE-Fitting.js/wiki/Github-Issue-Interface) and report the problem on [Github Issues Interface](https://github.com/tiktrimo/EVE-Fitting.js/issues)
+
+# Starting simulation
+You need both blue+red fits to start the simulation. Press highlighted button to start the simulation. If you want to restart the simulation press button next to the simulation start button.<br>
+![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/simulationStart.png)
+
+# Changing position/velocity
+Drag n drop to change position/velocity of the ship. Buttons above canvas change the viewport's position/zoom <br>
+![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/moveCanvas.gif)
+![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/canvasButtons.gif)
+
+# Stats for nerds(Not stable)
+You can see how the turret accuracy/ missile damage modifier is calculated. click wedge button under the canvas<br>
+![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/statsForNerds.gif)
 
 # Implemented modules
 Overload is not implemented yet. 
