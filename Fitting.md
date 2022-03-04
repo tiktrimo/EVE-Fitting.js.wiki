@@ -12,6 +12,10 @@ Press "Click here...." to start your fitting.
 You can find tooltips on most icons and buttons. You can find out the meaning of icons by hovering your mouse on the icons. If you are using mobile, long touching will make tooltips pop up
 ![enter image description here](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/tooltip.png?raw=true)
 
+# Import & Export
+Buttons are in the upper left corner. You can export/import data in EFT format.
+
+![enter image description here](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/exportImport.png?raw=true)
 # Tech Level
 ![enter image description here](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/TechLevel.png?raw=true)
 ![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/techBadge.png?raw=true)<br>
@@ -44,11 +48,6 @@ Colored arcs on the left of the item image indicate the state of a module
 ![enter image description here](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/stateFeedbackHighlight.png?raw=true)
 ### Loop slots
 This button turns on/off auto-looping of slots. This button will be useful when you change the ammo of same module multiple times.
-
-# Import & Export
-Buttons are in the upper left corner. You can export/import data in EFT format.
-
-![enter image description here](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/exportImport.png?raw=true)
 
 # Network Loading Indicator
 The blue-grey dot indicates you are downloading new data on Network.<br> 
