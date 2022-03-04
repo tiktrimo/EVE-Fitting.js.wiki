@@ -12,7 +12,8 @@ Drag n drop to change position/velocity of the ship. Buttons above canvas change
 ![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/canvasButtons.gif)
 
 # Stats for nerds(Not stable)
-You can see how the turret accuracy/ missile damage modifier is calculated. click wedge button under the canvas<br>
+You can see how the turret accuracy/ missile damage modifier is calculated. Click the arrow under the canvas to show stats.
+***Sometimes math expressions get mixed up. In this case close and reopen the panel to fix the bug ***<br>
 ![](https://github.com/tiktrimo/EVE-Fitting.js/blob/master/DOCS/statsForNerds.gif)
 
 # Implemented modules
