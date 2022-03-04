@@ -2,7 +2,7 @@
 **Step 1: Refresh the page. If Step 1 does not fix the problem go to Step 2 <br>
 Step 2: Press & Hold REPORT BUG button. CLEAR LOCAL STORAGE AND REFRESH button will appear. Press that<br><br>**
 
-If the steps above fixed the bug or not, please report the bug!
+Even if the steps above fixed the bug, please report the bug!
 
 
 # Bug Report
